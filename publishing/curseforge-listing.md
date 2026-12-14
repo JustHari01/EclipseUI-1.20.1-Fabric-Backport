@@ -4,7 +4,7 @@
 
 **Summary:** A Fabric 1.20.1 backport of EclipseUI, a themeable configuration screen library with widgets and ModMenu support.
 
-**Category:** Minecraft Mods → Libraries & API
+**Category:** Minecraft Mods → API and Library
 
 ## Description
 
