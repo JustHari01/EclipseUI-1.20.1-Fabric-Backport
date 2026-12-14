@@ -1,0 +1,48 @@
+pluginManagement {
+    def props = new Properties()
+    file('gradle.properties').withInputStream {
+        props.load(it)
+    }
+
+    repositories {
+        gradlePluginPortal()
+        mavenCentral()
+        maven {
+            name = 'Fabric'
+            url = 'https://maven.fabricmc.net/'
+        }
+        maven {
+            name = 'KikuGie'
+            url = 'https://maven.kikugie.dev/releases'
+        }
+        maven {
+            name = 'KikuGie Snapshots'
+            url = 'https://maven.kikugie.dev/snapshots'
+        }
+        maven {
+            name = 'isXander'
+            url = 'https://maven.isxander.dev/releases'
+        }
+    }
+
+    plugins {
+        id 'dev.kikugie.stonecutter' version props.getProperty('stonecutter_version')
+        id 'dev.isxander.modstitch.base' version props.getProperty('modstitch_version')
+        id 'net.fabricmc.fabric-loom-remap' version props.getProperty('fabric_loom_version')
+    }
+}
+
+plugins {
+    id 'dev.kikugie.stonecutter'
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+stonecutter {
+    centralScript = 'build.gradle'
+    create(rootProject) {
+        vers '1.20.1-fabric', '1.20.1'
+        vcsVersion = '1.20.1-fabric'
+    }
+}
+
+rootProject.name = 'EclipseUI'

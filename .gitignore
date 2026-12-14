@@ -1,0 +1,12 @@
+.dev/
+.gradle/
+.kotlin/
+.idea
+build/
+run/
+bin/
+logs/
+crash-reports/
+**/logs/
+**/crash-reports/
+*.log
