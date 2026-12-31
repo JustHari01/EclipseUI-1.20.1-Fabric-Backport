@@ -44,6 +44,5 @@ The remapped JAR and sources JAR are copied to bin/. The testmod/ project demons
     cd testmod
     .\gradlew.bat :fabric:build
 
-## AI assistance
 
 This unofficial backport was prepared with assistance from AI.
